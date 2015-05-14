@@ -1,6 +1,6 @@
 # Overview
 
-This page is the Wiki of technical document. Will create some stub, guideline, introduction about using, creating, template for manage team, project, customer about technical
+This page is the Wiki of technical document. Will create some stub, guideline, introduction... about using, creating, making template... for manage team, project, customer about technical
 
 # Minute of Meeting Template
 
